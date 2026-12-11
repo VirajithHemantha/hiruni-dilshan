@@ -2,7 +2,7 @@ import React, { useEffect, useRef, useState } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
 import { useSearchParams } from 'react-router-dom';
 
-const VIDEO_SRC = '/gemini_generated_video_fa8c97f1.mp4';
+const VIDEO_SRC = '/gemini_generated_video_8d13f065.mp4';
 const FIRST_FRAME_SRC = '/gemini-first-frame.jpg';
 const LAST_FRAME_SRC = '/gemini-last-frame.jpg';
 // Safety net after tapping: if the video stalls, still reveal the names.
