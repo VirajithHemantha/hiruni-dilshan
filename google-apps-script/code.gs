@@ -1,4 +1,4 @@
-const SPREADSHEET_ID = '1N4vnOVFVEk4-SwT-nwgvtF_R6E02VLz3ynLcBgXY5F0';
+const SPREADSHEET_ID = '1SSxwjpv4OmPdwETVvOWX8KPu4oe7nhomaBapQzxVfAw';
 const SHEET_NAMES = {
   rsvp: 'rsvp',
 };

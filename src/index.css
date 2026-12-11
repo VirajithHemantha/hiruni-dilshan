@@ -32,8 +32,8 @@
   
   /* Poruwa Theme */
   --color-poruwa-primary: #A0A0A0;
-  --color-poruwa-light: #F3E5AB;
-  --color-poruwa-bg: #FDFBF7;
+  --color-poruwa-light: #EDE7F6;
+  --color-poruwa-bg: #FFFFFF;
 
   /* Homecoming Theme */
   --color-homecoming-primary: #800020;
@@ -78,7 +78,7 @@
   }
 
   .text-gold-foil {
-    background: linear-gradient(180deg, #C9A65A 0%, #A68846 45%, #7A5E26 100%);
+    background: linear-gradient(180deg, #B39DDB 0%, #7E57C2 45%, #4527A0 100%);
     -webkit-background-clip: text;
     background-clip: text;
     color: transparent;

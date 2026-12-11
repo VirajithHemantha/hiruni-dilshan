@@ -36,7 +36,7 @@ export const Countdown: React.FC<CountdownProps> = ({ targetDate }) => {
         <SectionHeading eyebrow="Counting the days" title="Until We Say I Do" className="mb-10 sm:mb-12" />
 
         <motion.div
-          className="grid grid-cols-4 border-y border-[#A68846]/40 py-6 sm:py-8 bg-[#FBF8F3]/60 backdrop-blur-[2px]"
+          className="grid grid-cols-4 border-y border-[#7E57C2]/40 py-6 sm:py-8 bg-[#FFFFFF]/60 backdrop-blur-[2px]"
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
@@ -45,15 +45,15 @@ export const Countdown: React.FC<CountdownProps> = ({ targetDate }) => {
           {items.map((item, i) => (
             <div
               key={item.label}
-              className={`flex flex-col items-center gap-2 ${i > 0 ? 'border-l border-[#A68846]/30' : ''}`}
+              className={`flex flex-col items-center gap-2 ${i > 0 ? 'border-l border-[#7E57C2]/30' : ''}`}
             >
               <span
-                className="font-cormorant font-medium text-4xl sm:text-6xl leading-none text-[#1A1A1A]"
+                className="font-cormorant font-medium text-4xl sm:text-6xl leading-none text-[#2E1A47]"
                 style={{ fontVariantNumeric: 'tabular-nums' }}
               >
                 {String(item.value).padStart(2, '0')}
               </span>
-              <span className="font-cinzel uppercase text-[0.6rem] sm:text-xs tracking-[0.25em] text-[#8C6A2F]">
+              <span className="font-cinzel uppercase text-[0.6rem] sm:text-xs tracking-[0.25em] text-[#5E35B1]">
                 {item.label}
               </span>
             </div>

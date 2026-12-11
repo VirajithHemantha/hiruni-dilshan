@@ -4,9 +4,9 @@ import { Heart, Camera, Car } from 'lucide-react';
 import { SectionHeading } from './Ornaments';
 
 const events = [
-  { time: '10:00 AM', title: 'Arrival of guests', icon: Heart },
-  { time: 'Auspicious time', title: 'Poruwa ceremony', icon: Camera },
-  { time: 'Evening', title: 'Bride and groom departure', icon: Car },
+  { time: '9:00 AM', title: 'Arrival of guests', icon: Heart },
+  { time: '9:20 AM', title: 'Poruwa ceremony', icon: Camera },
+  { time: '4:00 PM', title: 'Bride and groom departure', icon: Car },
 ];
 
 export const Timeline: React.FC = () => {
@@ -17,7 +17,7 @@ export const Timeline: React.FC = () => {
 
         <div className="relative">
           {/* Vertical gold line */}
-          <div className="absolute left-1/2 -translate-x-1/2 top-2 bottom-2 w-px bg-gradient-to-b from-transparent via-[#A68846]/60 to-transparent" />
+          <div className="absolute left-1/2 -translate-x-1/2 top-2 bottom-2 w-px bg-gradient-to-b from-transparent via-[#7E57C2]/60 to-transparent" />
 
           <div className="space-y-10 sm:space-y-12">
             {events.map((event, index) => (
@@ -30,17 +30,17 @@ export const Timeline: React.FC = () => {
                 className={`flex flex-col md:flex-row items-center gap-3 md:gap-8 ${index % 2 === 0 ? '' : 'md:flex-row-reverse'}`}
               >
                 <div className={`flex-1 w-full text-center ${index % 2 === 0 ? 'md:text-right' : 'md:text-left'}`}>
-                  <span className="font-cinzel text-lg sm:text-xl tracking-[0.15em] text-[#1A1A1A] bg-[#FBF8F3]/80 px-2">
+                  <span className="font-cinzel text-lg sm:text-xl tracking-[0.15em] text-[#2E1A47] bg-[#FFFFFF]/80 px-2">
                     {event.time}
                   </span>
                 </div>
 
-                <div className="relative z-10 w-12 h-12 sm:w-14 sm:h-14 rounded-full bg-[#FBF8F3] border border-[#A68846]/60 flex items-center justify-center shadow-[0_6px_20px_rgba(120,90,40,0.15)] outline outline-1 outline-offset-4 outline-[#A68846]/25">
-                  <event.icon className="w-5 h-5 sm:w-6 sm:h-6 text-[#A68846]" strokeWidth={1.4} />
+                <div className="relative z-10 w-12 h-12 sm:w-14 sm:h-14 rounded-full bg-[#FFFFFF] border border-[#7E57C2]/60 flex items-center justify-center shadow-[0_6px_20px_rgba(94,53,177,0.15)] outline outline-1 outline-offset-4 outline-[#7E57C2]/25">
+                  <event.icon className="w-5 h-5 sm:w-6 sm:h-6 text-[#7E57C2]" strokeWidth={1.4} />
                 </div>
 
                 <div className={`flex-1 w-full text-center ${index % 2 === 0 ? 'md:text-left' : 'md:text-right'}`}>
-                  <h4 className="inline font-cormorant italic text-2xl sm:text-[1.7rem] text-[#1A1A1A] leading-tight tracking-normal bg-[#FBF8F3]/80 px-2">
+                  <h4 className="inline font-cormorant italic text-2xl sm:text-[1.7rem] text-[#2E1A47] leading-tight tracking-normal bg-[#FFFFFF]/80 px-2">
                     {event.title}
                   </h4>
                 </div>

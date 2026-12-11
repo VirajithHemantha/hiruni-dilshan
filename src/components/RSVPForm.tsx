@@ -39,23 +39,16 @@ export const RSVPForm: React.FC = () => {
 
   return (
     <section id="rsvp" aria-label="RSVP" className="py-20 sm:py-28 px-8 sm:px-6 bg-transparent">
-      <div className="mx-auto max-w-xl text-center text-[#1A1A1A]">
+      <div className="mx-auto max-w-xl text-center text-[#2E1A47]">
         <SectionHeading eyebrow="RSVP" title="Kindly Respond" className="mb-8" />
 
         <p className="font-cormorant italic text-xl sm:text-2xl text-[#3A3A3A]">
           Kindly reply by the 10th of January 2027
         </p>
-        <div className="mt-6 flex flex-col sm:flex-row gap-3 justify-center font-cinzel text-xs sm:text-sm tracking-[0.2em]">
-          {["+94740003617", "+94775199010"].map((num) => (
-            <a key={num} href={`tel:${num}`} className="px-5 py-3 border border-[#A68846]/60 bg-[#FBF8F3]/70 text-[#1A1A1A] hover:bg-[#A68846] hover:text-white transition-colors">
-              {num.replace(/^\+94(\d{2})(\d{3})(\d{4})$/, "+94 $1 $2 $3")}
-            </a>
-          ))}
-        </div>
 
         <div className="mt-10 sm:mt-12">
           {submitted ? (
-            <div className="mx-auto max-w-sm px-6 py-8 border border-[#A68846]/50 bg-[#FBF8F3]/85 outline outline-1 outline-offset-[6px] outline-[#A68846]/25">
+            <div className="mx-auto max-w-sm px-6 py-8 border border-[#7E57C2]/50 bg-[#FFFFFF]/85 outline outline-1 outline-offset-[6px] outline-[#7E57C2]/25">
               <p className="font-script text-gold-foil text-5xl leading-[1.2]">Thank you</p>
               <p className="mt-2 font-cormorant italic text-lg text-[#3A3A3A]">Your response has been recorded.</p>
             </div>
@@ -67,7 +60,7 @@ export const RSVPForm: React.FC = () => {
                 onChange={(e) => setName(e.target.value)}
                 placeholder="Your name"
                 aria-label="Your name"
-                className="w-full bg-transparent border-b border-[#A68846] text-center text-[#1A1A1A] pb-2 font-cormorant italic text-xl focus:outline-none focus:border-[#1A1A1A] transition-colors placeholder:text-[#1A1A1A]/40"
+                className="w-full bg-transparent border-b border-[#7E57C2] text-center text-[#2E1A47] pb-2 font-cormorant italic text-xl focus:outline-none focus:border-[#2E1A47] transition-colors placeholder:text-[#2E1A47]/40"
                 disabled={isSubmitting}
               />
               {error && <p className="-mt-3 font-cormorant italic text-base text-[#9B2C2C]">{error}</p>}
@@ -76,7 +69,7 @@ export const RSVPForm: React.FC = () => {
                   type="button"
                   onClick={() => handleRSVP('Accepts')}
                   disabled={isSubmitting}
-                  className="w-full py-4 font-cinzel text-xs sm:text-sm uppercase tracking-[0.3em] bg-[#1A1A1A] text-[#F3E7C9] border border-[#1A1A1A] hover:bg-[#A68846] hover:border-[#A68846] hover:text-white transition-colors duration-300 disabled:opacity-50 disabled:cursor-not-allowed cursor-pointer"
+                  className="w-full py-4 font-cinzel text-xs sm:text-sm uppercase tracking-[0.3em] bg-[#2E1A47] text-[#EDE7F6] border border-[#2E1A47] hover:bg-[#7E57C2] hover:border-[#7E57C2] hover:text-white transition-colors duration-300 disabled:opacity-50 disabled:cursor-not-allowed cursor-pointer"
                 >
                   {isSubmitting ? 'Submitting…' : 'Joyfully Accepts'}
                 </button>
@@ -84,7 +77,7 @@ export const RSVPForm: React.FC = () => {
                   type="button"
                   onClick={() => handleRSVP('Declines')}
                   disabled={isSubmitting}
-                  className="w-full py-4 font-cinzel text-xs sm:text-sm uppercase tracking-[0.3em] bg-[#FBF8F3]/70 text-[#1A1A1A] border border-[#A68846] hover:bg-[#FBF8F3] transition-colors duration-300 disabled:opacity-50 disabled:cursor-not-allowed cursor-pointer"
+                  className="w-full py-4 font-cinzel text-xs sm:text-sm uppercase tracking-[0.3em] bg-[#FFFFFF]/70 text-[#2E1A47] border border-[#7E57C2] hover:bg-[#FFFFFF] transition-colors duration-300 disabled:opacity-50 disabled:cursor-not-allowed cursor-pointer"
                 >
                   {isSubmitting ? 'Submitting…' : 'Regretfully Declines'}
                 </button>

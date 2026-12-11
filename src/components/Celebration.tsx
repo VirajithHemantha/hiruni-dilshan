@@ -9,26 +9,26 @@ export const Celebration: React.FC = () => {
         <SectionHeading eyebrow="When & where" title="The Celebration" className="mb-10 sm:mb-12" />
 
         <motion.div
-          className="flex flex-col items-center text-[#1A1A1A]"
+          className="flex flex-col items-center text-[#2E1A47]"
           initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.9 }}
         >
-          <p className="font-cormorant italic text-2xl sm:text-3xl">Sunday</p>
-          <p className="mt-1 font-cinzel tracking-[0.2em] text-base sm:text-lg">24th of January 2027</p>
-          <p className="mt-3 font-cormorant text-xl sm:text-2xl text-[#3A3A3A]">10.00 AM</p>
+          <p className="font-cormorant italic text-2xl sm:text-3xl">Monday</p>
+          <p className="mt-1 font-cinzel tracking-[0.2em] text-base sm:text-lg">25th of January 2027</p>
+          <p className="mt-3 font-cormorant text-xl sm:text-2xl text-[#3A3A3A]">9.00 AM</p>
 
           <Divider className="my-6" />
 
-          <p className="font-cinzel uppercase tracking-[0.2em] text-base sm:text-lg">Sirimali Grand Meridian</p>
-          <p className="mt-1 font-cormorant italic text-xl sm:text-2xl text-[#3A3A3A]">Narammala</p>
+          <p className="font-cinzel uppercase tracking-[0.2em] text-base sm:text-lg">The Epitome Hotel</p>
+          <p className="mt-1 font-cormorant italic text-xl sm:text-2xl text-[#3A3A3A]">Kurunegala</p>
 
           <a
-            href="https://www.google.com/maps/search/?api=1&query=Sirimali+Grand+Meridian+Narammala"
+            href="https://www.google.com/maps/search/?api=1&query=The+Epitome+Hotel+Kurunegala"
             target="_blank"
             rel="noopener noreferrer"
-            className="mt-8 inline-block px-9 py-3 border border-[#A68846] text-[#1A1A1A] font-cinzel text-xs sm:text-sm uppercase tracking-[0.3em] bg-[#FBF8F3]/80 hover:bg-[#1A1A1A] hover:text-[#F3E7C9] transition-colors duration-300"
+            className="mt-8 inline-block px-9 py-3 border border-[#7E57C2] text-[#2E1A47] font-cinzel text-xs sm:text-sm uppercase tracking-[0.3em] bg-[#FFFFFF]/80 hover:bg-[#2E1A47] hover:text-[#EDE7F6] transition-colors duration-300"
           >
             View Map
           </a>

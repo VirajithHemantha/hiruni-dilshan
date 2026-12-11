@@ -2,7 +2,7 @@ type SheetName = 'rsvp';
 
 type SheetPayload = Record<string, string | number>;
 
-const GOOGLE_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbx7MbCb3Fo2EPJ_rELru2XGr1aPWZyxGHo1BscNicVhHZ4E7MKEUlft8XBdHeWiETsd/exec";
+const GOOGLE_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbzsKEGAa3nuiv-y_ITvXm0j5W-oydnqJ0yhZLFqRheBdXW_exWPzgXVrbUxmUM--61B/exec";
 
 export async function submitToGoogleSheet(sheet: SheetName, payload: SheetPayload): Promise<void> {
   if (!GOOGLE_SCRIPT_URL) {

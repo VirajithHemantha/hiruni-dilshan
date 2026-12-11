@@ -10,8 +10,8 @@ export const Footer: React.FC = () => {
         <h2 className="font-script text-gold-foil text-6xl sm:text-7xl leading-[1.2] tracking-normal">
           With Love, Until Then
         </h2>
-        <p className="mt-3 font-cormorant italic text-2xl sm:text-3xl text-[#1A1A1A]">Dilki &amp; Dilan</p>
-        <p className="mt-2 font-cinzel tracking-[0.35em] text-sm text-[#555]">24 · 01 · 2027</p>
+        <p className="mt-3 font-cormorant italic text-2xl sm:text-3xl text-[#2E1A47]">Hiruni &amp; Dilshan</p>
+        <p className="mt-2 font-cinzel tracking-[0.35em] text-sm text-[#555]">25 · 01 · 2027</p>
 
         <Divider className="mt-8" />
 
@@ -20,7 +20,7 @@ export const Footer: React.FC = () => {
           <a
             target="_blank"
             rel="noreferrer"
-            className="font-semibold text-[#8C6A2F] underline underline-offset-4 decoration-[#A68846]/50 hover:text-[#1A1A1A] transition-colors"
+            className="font-semibold text-[#5E35B1] underline underline-offset-4 decoration-[#7E57C2]/50 hover:text-[#2E1A47] transition-colors"
             href="https://wa.me/94707819074"
           >
             invitemint

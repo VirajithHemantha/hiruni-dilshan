@@ -16,7 +16,7 @@ export const IntroVideo: React.FC<ViewInvitationProps> = ({ onComplete }) => {
       initial={{ opacity: 0 }}
       animate={{ opacity: 1 }}
       exit={{ opacity: 0, transition: { duration: 1 } }}
-      className="fixed inset-0 z-[200] flex items-center justify-center bg-[#FDFBF7] overflow-hidden"
+      className="fixed inset-0 z-[200] flex items-center justify-center bg-[#FFFFFF] overflow-hidden"
     >
       <div className="absolute inset-0 w-full h-full">
         <img 
@@ -25,7 +25,7 @@ export const IntroVideo: React.FC<ViewInvitationProps> = ({ onComplete }) => {
           className="w-full h-full object-cover"
         />
       </div>
-      <div className="absolute inset-0 pointer-events-none opacity-20" style={{ background: "radial-gradient(circle at center, #A68846 0%, transparent 70%)" }} />
+      <div className="absolute inset-0 pointer-events-none opacity-20" style={{ background: "radial-gradient(circle at center, #7E57C2 0%, transparent 70%)" }} />
       <div className="relative z-10 text-center flex flex-col items-center justify-between sm:justify-center w-full h-[100dvh] py-24 sm:py-0 px-4">
         <h1 className="flex flex-col items-center gap-2 sm:gap-3 mt-4 sm:mt-0 mb-8 sm:mb-12">
           <span className="text-xs sm:text-sm md:text-base tracking-[0.3em] sm:tracking-[0.4em] uppercase text-white mb-2 sm:mb-4 font-semibold">
