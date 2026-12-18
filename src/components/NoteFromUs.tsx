@@ -52,7 +52,7 @@ export const NoteFromUs: React.FC = () => {
 
         <Divider className="my-7" />
 
-        <p className="font-cinzel tracking-[0.25em] text-base sm:text-lg">SUNDAY · 25 · 01 · 2027</p>
+        <p className="font-cinzel tracking-[0.25em] text-base sm:text-lg">MONDAY · 25 · 01 · 2027</p>
         <p className="mt-2 font-cinzel tracking-[0.25em] text-sm sm:text-base text-[#5E35B1]">AT 9.00 IN THE MORNING</p>
         <p className="mt-2 font-cormorant italic text-xl sm:text-2xl text-[#3A3A3A]">The Epitome Hotel, Kurunegala</p>
 
